@@ -1,19 +1,19 @@
 # 🎮 Number Quest — Number Guessing Game in C
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=NUMBER+QUEST;Think.+Guess.+Conquer.;Can+You+Find+The+Secret+Number%3F" alt="Number Quest Animated Title"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=NUMBER+QUEST;Think.+Guess.+Conquer.;Can+You+Find+The+Secret+Number%3F](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=700\&size=32\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=NUMBER+QUEST;Think.+Guess.+Conquer.;Can+You+Find+The+Secret+Number%3F)" alt="Number Quest Animated Title"/>
+\</p>
 
-<p align="center">
-  A simple yet exciting number guessing game developed using the C programming language.
-</p>
+\<p align="center">
+&#x20; A simple yet exciting number guessing game developed using the C programming language.
+\</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Language-C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Subject-FOCP-7B2CBF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Project-Number%20Quest-00BFA6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Language-C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/Language-C-00599C?style=for-the-badge\&logo=c\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Subject-FOCP-7B2CBF?style=for-the-badge](https://img.shields.io/badge/Subject-FOCP-7B2CBF?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Project-Number%20Quest-00BFA6?style=for-the-badge](https://img.shields.io/badge/Project-Number%20Quest-00BFA6?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success?style=for-the-badge](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)"/>
+\</p>
 
 ---
 
@@ -34,10 +34,10 @@ With every guess, the game provides helpful hints indicating whether the entered
 Choose your challenge:
 
 | Difficulty | Number Range | Maximum Attempts |
-|:---:|:---:|:---:|
-| 🟢 Easy | 1 – 100 | 10 |
-| 🟡 Medium | 1 – 200 | 7 |
-| 🔴 Hard | 1 – 300 | 5 |
+| :--------: | :----------: | :--------------: |
+|   🟢 Easy  |    1 – 100   |        10        |
+|  🟡 Medium |    1 – 200   |         7        |
+|   🔴 Hard  |    1 – 300   |         5        |
 
 ## ✨ Key Features
 
@@ -87,11 +87,11 @@ flowchart TD
 
 ## 🛠️ Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| C Programming | Core game development |
-| GCC Compiler | Compiling the source code |
-| Visual Studio Code | Writing and editing code |
+| Technology           | Purpose                                          |
+| -------------------- | ------------------------------------------------ |
+| C Programming        | Core game development                            |
+| GCC Compiler         | Compiling the source code                        |
+| Visual Studio Code   | Writing and editing code                         |
 | Standard C Libraries | Input, output, random number generation and time |
 
 ## 💻 C Programming Concepts Applied
@@ -106,47 +106,7 @@ This project demonstrates the practical application of fundamental C programming
 - **User Input and Output** – Using `scanf()` and `printf()`.
 - **Operators and Expressions** – Performing comparisons and calculating remaining attempts.
 
-## 🚀 Getting Started
-
-Follow these steps to run Number Quest on your computer.
-
-### Prerequisites
-
-- Visual Studio Code or any C-compatible code editor.
-- GCC compiler installed and configured.
-- Basic knowledge of using a terminal.
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/ShrujalPanat/Project_Number_Quest.git
-```
-
-### 2. Open the Project Folder
-
-```bash
-cd Project_Number_Quest
-```
-
-### 3. Compile the Source Code
-
-```bash
-gcc -Wall SourceCode.c -o NumberQuest
-```
-
-### 4. Run the Game
-
-**Windows PowerShell:**
-
-```powershell
-.\NumberQuest.exe
-```
-
-**Linux / macOS:**
-
-```bash
-./NumberQuest
-```
+##
 
 ## 📁 Project Structure
 
@@ -167,11 +127,11 @@ Project_Number_Quest/
 
 Developed collaboratively as an academic project for **Fundamentals of C Programming (FOCP)**.
 
-| Team Member | Roll Number |
-|---|---|
-| **Shrujal Panat** | 26CSU300 |
-| **Priyanshu Sheoran** | 26CSU221 |
-| **Ansh Yadav** | 26CSU282 |
+| Team Member           | Roll Number |
+| --------------------- | ----------- |
+| **Shrujal Panat**     | 26CSU300    |
+| **Priyanshu Sheoran** | 26CSU221    |
+| **Ansh Yadav**        | 26CSU282    |
 
 ## 🎯 Learning Outcomes
 
@@ -203,10 +163,11 @@ Through this project, we applied our theoretical knowledge of C programming to a
 
 ---
 
-<p align="center">
-  <b>🎮 THINK SMART. GUESS RIGHT. WIN THE QUEST! 🎮</b>
-</p>
+\<p align="center">
+&#x20; \<b>🎮 THINK SMART. GUESS RIGHT. WIN THE QUEST! 🎮\</b>
+\</p>
 
-<p align="center">
-  Made with ❤️ and C by the Number Quest Team.
-</p>
+\<p align="center">
+&#x20; Made with ❤️ and C by the Number Quest Team.
+\</p>
+
